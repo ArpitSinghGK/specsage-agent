@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1446 660" width="1446" height="660" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1446" height="660" fill="#0d1117"/>
+<text x="723" y="38" fill="#e6edf3" font-size="26" font-weight="700" text-anchor="middle">SpecSage - Product Knowledge Agent &amp; Digest Automation</text>
+<path id="edge0" d="M 250.0 191.0 L 368.0 191.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 250.0 191.0 L 368.0 191.0" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="368.0,191.0 360.1,195.3 360.1,186.7" fill="#94a3b8"/>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge0"/></animateMotion></circle>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge0"/></animateMotion></circle>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge0"/></animateMotion></circle>
+<rect x="249.0" y="180.0" width="120.0" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="309.0" y="194.0" fill="#8b949e" font-size="12" text-anchor="middle">structured data</text>
+<path id="edge1" d="M 526.0 191.0 L 644.0 191.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 526.0 191.0 L 644.0 191.0" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="644.0,191.0 636.1,195.3 636.1,186.7" fill="#38bdf8"/>
+<circle r="4.2" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge1"/></animateMotion></circle>
+<circle r="4.2" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge1"/></animateMotion></circle>
+<circle r="4.2" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge1"/></animateMotion></circle>
+<rect x="525.0" y="180.0" width="120.0" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="585.0" y="194.0" fill="#8b949e" font-size="12" text-anchor="middle">product records</text>
+<path id="edge2" d="M 802.0 191.0 L 920.0 191.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 802.0 191.0 L 920.0 191.0" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="920.0,191.0 912.1,195.3 912.1,186.7" fill="#38bdf8"/>
+<circle r="4.2" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge2"/></animateMotion></circle>
+<circle r="4.2" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge2"/></animateMotion></circle>
+<circle r="4.2" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge2"/></animateMotion></circle>
+<rect x="819.0" y="180.0" width="84.0" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="861.0" y="194.0" fill="#8b949e" font-size="12" text-anchor="middle">embeddings</text>
+<path id="edge3" d="M 250.0 361.0 L 368.0 361.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 250.0 361.0 L 368.0 361.0" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="368.0,361.0 360.1,365.3 360.1,356.7" fill="#94a3b8"/>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge3"/></animateMotion></circle>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge3"/></animateMotion></circle>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge3"/></animateMotion></circle>
+<rect x="256.2" y="350.0" width="105.6" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="309.0" y="364.0" fill="#8b949e" font-size="12" text-anchor="middle">asks question</text>
+<path id="edge4" d="M 526.0 361.0 L 644.0 361.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 526.0 361.0 L 644.0 361.0" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="644.0,361.0 636.1,365.3 636.1,356.7" fill="#34d399"/>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge4"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge4"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge4"/></animateMotion></circle>
+<rect x="535.8" y="350.0" width="98.4" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="585.0" y="364.0" fill="#8b949e" font-size="12" text-anchor="middle">HTTP request</text>
+<path id="edge5" d="M 802.0 361.0 L 920.0 361.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 802.0 361.0 L 920.0 361.0" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="920.0,361.0 912.1,365.3 912.1,356.7" fill="#34d399"/>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge5"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge5"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge5"/></animateMotion></circle>
+<rect x="837.0" y="350.0" width="48.0" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="861.0" y="364.0" fill="#8b949e" font-size="12" text-anchor="middle">query</text>
+<path id="edge6" d="M 999.0 228.0 L 999.0 324.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 999.0 228.0 L 999.0 324.0" fill="none" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="999.0,324.0 994.7,316.1 1003.3,316.1" fill="#a78bfa"/>
+<circle r="4.2" fill="#a78bfa" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge6"/></animateMotion></circle>
+<circle r="4.2" fill="#a78bfa" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge6"/></animateMotion></circle>
+<circle r="4.2" fill="#a78bfa" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge6"/></animateMotion></circle>
+<rect x="942.6" y="265.0" width="112.8" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="999.0" y="279.0" fill="#8b949e" font-size="12" text-anchor="middle">retrieve top-k</text>
+<path id="edge7" d="M 1078.0 361.0 L 1196.0 361.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 1078.0 361.0 L 1196.0 361.0" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="1196.0,361.0 1188.1,365.3 1188.1,356.7" fill="#34d399"/>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge7"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge7"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge7"/></animateMotion></circle>
+<rect x="1066.2" y="350.0" width="141.6" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="1137.0" y="364.0" fill="#8b949e" font-size="12" text-anchor="middle">context + question</text>
+<path id="edge8" d="M 1196.0 361.0 L 1078.0 361.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 1196.0 361.0 L 1078.0 361.0" fill="none" stroke="#f472b6" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="1078.0,361.0 1085.9,356.7 1085.9,365.3" fill="#f472b6"/>
+<circle r="4.2" fill="#f472b6" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge8"/></animateMotion></circle>
+<circle r="4.2" fill="#f472b6" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge8"/></animateMotion></circle>
+<circle r="4.2" fill="#f472b6" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge8"/></animateMotion></circle>
+<rect x="1080.6" y="350.0" width="112.8" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="1137.0" y="364.0" fill="#8b949e" font-size="12" text-anchor="middle">factual answer</text>
+<path id="edge9" d="M 920.0 361.0 L 526.0 361.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 920.0 361.0 L 526.0 361.0" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="526.0,361.0 533.9,356.7 533.9,365.3" fill="#34d399"/>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge9"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge9"/></animateMotion></circle>
+<circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge9"/></animateMotion></circle>
+<rect x="695.4" y="350.0" width="55.2" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="723.0" y="364.0" fill="#8b949e" font-size="12" text-anchor="middle">answer</text>
+<path id="edge10" d="M 201.0 228.0 L 417.0 494.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 201.0 228.0 L 417.0 494.0" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="417.0,494.0 408.6,490.6 415.3,485.1" fill="#94a3b8"/>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge10"/></animateMotion></circle>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge10"/></animateMotion></circle>
+<circle r="4.2" fill="#94a3b8" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge10"/></animateMotion></circle>
+<rect x="245.4" y="350.0" width="127.2" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="309.0" y="364.0" fill="#8b949e" font-size="12" text-anchor="middle">poll for changes</text>
+<path id="edge11" d="M 526.0 531.0 L 644.0 531.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 526.0 531.0 L 644.0 531.0" fill="none" stroke="#f97316" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="644.0,531.0 636.1,535.3 636.1,526.7" fill="#f97316"/>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge11"/></animateMotion></circle>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge11"/></animateMotion></circle>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge11"/></animateMotion></circle>
+<rect x="510.6" y="520.0" width="148.8" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="585.0" y="534.0" fill="#8b949e" font-size="12" text-anchor="middle">new/changed entries</text>
+<path id="edge12" d="M 802.0 531.0 L 920.0 531.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 802.0 531.0 L 920.0 531.0" fill="none" stroke="#f97316" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="920.0,531.0 912.1,535.3 912.1,526.7" fill="#f97316"/>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge12"/></animateMotion></circle>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge12"/></animateMotion></circle>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge12"/></animateMotion></circle>
+<rect x="815.4" y="520.0" width="91.2" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="861.0" y="534.0" fill="#8b949e" font-size="12" text-anchor="middle">digest text</text>
+<path id="edge13" d="M 1078.0 531.0 L 1196.0 531.0" fill="none" stroke="#30363d" stroke-width="2.4"/>
+<path d="M 1078.0 531.0 L 1196.0 531.0" fill="none" stroke="#f97316" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 15" opacity="0.9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="0.85s" repeatCount="indefinite"/></path>
+<polygon points="1196.0,531.0 1188.1,535.3 1188.1,526.7" fill="#f97316"/>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge13"/></animateMotion></circle>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.50s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge13"/></animateMotion></circle>
+<circle r="4.2" fill="#f97316" filter="url(#glow)"><animateMotion dur="1.5s" begin="1.00s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#edge13"/></animateMotion></circle>
+<rect x="1062.6" y="520.0" width="148.8" height="18" rx="6" fill="#0d1117" opacity="0.85"/>
+<text x="1137.0" y="534.0" fill="#8b949e" font-size="12" text-anchor="middle">email / Slack alert</text>
+<rect x="92.0" y="154.0" width="158" height="74" rx="14" fill="#161b22" stroke="#94a3b8" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="106.0" y="152.0" width="130" height="4" rx="2" fill="#94a3b8"/>
+<text x="171.0" y="187.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Product</text>
+<text x="171.0" y="204.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Knowledge Base</text>
+<rect x="92.0" y="324.0" width="158" height="74" rx="14" fill="#161b22" stroke="#94a3b8" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="106.0" y="322.0" width="130" height="4" rx="2" fill="#94a3b8"/>
+<text x="171.0" y="357.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Website</text>
+<text x="171.0" y="374.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Visitor</text>
+<rect x="368.0" y="154.0" width="158" height="74" rx="14" fill="#161b22" stroke="#38bdf8" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="382.0" y="152.0" width="130" height="4" rx="2" fill="#38bdf8"/>
+<text x="447.0" y="187.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Ingestion</text>
+<text x="447.0" y="204.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Loader</text>
+<rect x="368.0" y="324.0" width="158" height="74" rx="14" fill="#161b22" stroke="#34d399" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="382.0" y="322.0" width="130" height="4" rx="2" fill="#34d399"/>
+<text x="447.0" y="357.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Chat</text>
+<text x="447.0" y="374.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Widget</text>
+<rect x="368.0" y="494.0" width="158" height="74" rx="14" fill="#161b22" stroke="#f97316" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="382.0" y="492.0" width="130" height="4" rx="2" fill="#f97316"/>
+<text x="447.0" y="527.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Change</text>
+<text x="447.0" y="544.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Monitor</text>
+<rect x="644.0" y="154.0" width="158" height="74" rx="14" fill="#161b22" stroke="#38bdf8" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="658.0" y="152.0" width="130" height="4" rx="2" fill="#38bdf8"/>
+<text x="723.0" y="187.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Embedder</text>
+<text x="723.0" y="204.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">(MiniLM)</text>
+<rect x="644.0" y="324.0" width="158" height="74" rx="14" fill="#161b22" stroke="#34d399" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="658.0" y="322.0" width="130" height="4" rx="2" fill="#34d399"/>
+<text x="723.0" y="357.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">FastAPI</text>
+<text x="723.0" y="374.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Chat Endpoint</text>
+<rect x="644.0" y="494.0" width="158" height="74" rx="14" fill="#161b22" stroke="#f97316" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="658.0" y="492.0" width="130" height="4" rx="2" fill="#f97316"/>
+<text x="723.0" y="527.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Digest Summarizer</text>
+<text x="723.0" y="544.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">(Claude Sonnet)</text>
+<rect x="920.0" y="154.0" width="158" height="74" rx="14" fill="#161b22" stroke="#a78bfa" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="934.0" y="152.0" width="130" height="4" rx="2" fill="#a78bfa"/>
+<text x="999.0" y="187.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Vector Store</text>
+<text x="999.0" y="204.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">(FAISS / Pinecone)</text>
+<rect x="920.0" y="324.0" width="158" height="74" rx="14" fill="#161b22" stroke="#34d399" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="934.0" y="322.0" width="130" height="4" rx="2" fill="#34d399"/>
+<text x="999.0" y="357.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">RAG Chat</text>
+<text x="999.0" y="374.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Agent</text>
+<rect x="920.0" y="494.0" width="158" height="74" rx="14" fill="#161b22" stroke="#f97316" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="934.0" y="492.0" width="130" height="4" rx="2" fill="#f97316"/>
+<text x="999.0" y="527.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Notifier</text>
+<text x="999.0" y="544.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">(Email / Slack)</text>
+<rect x="1196.0" y="324.0" width="158" height="74" rx="14" fill="#161b22" stroke="#f472b6" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="1210.0" y="322.0" width="130" height="4" rx="2" fill="#f472b6"/>
+<text x="1275.0" y="357.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Claude Haiku</text>
+<text x="1275.0" y="374.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">LLM</text>
+<rect x="1196.0" y="494.0" width="158" height="74" rx="14" fill="#161b22" stroke="#facc15" stroke-width="2"><animate attributeName="stroke-width" values="2;3.4;2" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="1210.0" y="492.0" width="130" height="4" rx="2" fill="#facc15"/>
+<text x="1275.0" y="527.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">Stakeholders</text>
+<text x="1275.0" y="544.5" fill="#e6edf3" font-size="14.5" font-weight="600" text-anchor="middle">&amp; Customers</text>
+</svg>
