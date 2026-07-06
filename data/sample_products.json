@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sp-100",
+    "name": "AeroFlow X1 Inline Pump",
+    "category": "Industrial Pumps",
+    "description": "Compact single-stage centrifugal pump for continuous-duty fluid transfer.",
+    "specs": {
+      "flow_rate": "450 L/min",
+      "max_head": "38 m",
+      "motor_power": "5.5 kW",
+      "inlet_diameter": "80 mm",
+      "material": "Stainless steel 316",
+      "ip_rating": "IP55"
+    },
+    "updated_at": "2026-06-01"
+  },
+  {
+    "id": "sp-101",
+    "name": "AeroFlow X1 Inline Pump",
+    "category": "Industrial Pumps",
+    "description": "Compact single-stage centrifugal pump for continuous-duty fluid transfer. Firmware v2 adds dry-run protection.",
+    "specs": {
+      "flow_rate": "450 L/min",
+      "max_head": "38 m",
+      "motor_power": "5.5 kW",
+      "inlet_diameter": "80 mm",
+      "material": "Stainless steel 316",
+      "ip_rating": "IP55",
+      "dry_run_protection": "Yes (firmware v2+)"
+    },
+    "updated_at": "2026-07-01"
+  },
+  {
+    "id": "sp-200",
+    "name": "TempSense P3 Wireless Sensor",
+    "category": "Sensors",
+    "description": "Battery-powered wireless temperature and humidity sensor for cold-chain monitoring.",
+    "specs": {
+      "temperature_range": "-40C to 85C",
+      "humidity_range": "0-100% RH",
+      "battery_life": "24 months",
+      "connectivity": "LoRaWAN",
+      "accuracy": "+/-0.3C"
+    },
+    "updated_at": "2026-05-15"
+  },
+  {
+    "id": "sp-300",
+    "name": "GridLine 48V Battery Module",
+    "category": "Energy Storage",
+    "description": "Modular lithium iron phosphate battery pack for commercial backup power systems.",
+    "specs": {
+      "voltage": "48V",
+      "capacity": "100 Ah",
+      "chemistry": "LiFePO4",
+      "cycle_life": "6000 cycles at 80% DoD",
+      "weight": "42 kg",
+      "warranty": "10 years"
+    },
+    "updated_at": "2026-06-20"
+  }
+]

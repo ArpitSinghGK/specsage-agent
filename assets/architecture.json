@@ -1,0 +1,41 @@
+{
+  "title": "SpecSage - Product Knowledge Agent & Digest Automation",
+  "theme": "dark",
+  "nodes": [
+    {"id": "kb",           "label": "Product\nKnowledge Base",     "col": 0, "row": 0, "color": "#94a3b8"},
+    {"id": "visitor",      "label": "Website\nVisitor",            "col": 0, "row": 1, "color": "#94a3b8"},
+
+    {"id": "loader",       "label": "Ingestion\nLoader",           "col": 1, "row": 0, "color": "#38bdf8"},
+    {"id": "widget",       "label": "Chat\nWidget",                "col": 1, "row": 1, "color": "#34d399"},
+    {"id": "monitor",      "label": "Change\nMonitor",             "col": 1, "row": 2, "color": "#f97316"},
+
+    {"id": "embedder",     "label": "Embedder\n(MiniLM)",          "col": 2, "row": 0, "color": "#38bdf8"},
+    {"id": "api",          "label": "FastAPI\nChat Endpoint",      "col": 2, "row": 1, "color": "#34d399"},
+    {"id": "summarizer",   "label": "Digest Summarizer\n(Claude Sonnet)", "col": 2, "row": 2, "color": "#f97316"},
+
+    {"id": "vectorstore",  "label": "Vector Store\n(FAISS / Pinecone)", "col": 3, "row": 0, "color": "#a78bfa"},
+    {"id": "agent",        "label": "RAG Chat\nAgent",             "col": 3, "row": 1, "color": "#34d399"},
+    {"id": "notifier",     "label": "Notifier\n(Email / Slack)",   "col": 3, "row": 2, "color": "#f97316"},
+
+    {"id": "llm",          "label": "Claude Haiku\nLLM",           "col": 4, "row": 1, "color": "#f472b6"},
+    {"id": "stakeholders", "label": "Stakeholders\n& Customers",   "col": 4, "row": 2, "color": "#facc15"}
+  ],
+  "edges": [
+    {"from": "kb",          "to": "loader",      "label": "structured data"},
+    {"from": "loader",      "to": "embedder",    "label": "product records"},
+    {"from": "embedder",    "to": "vectorstore", "label": "embeddings"},
+
+    {"from": "visitor",     "to": "widget",      "label": "asks question"},
+    {"from": "widget",      "to": "api",         "label": "HTTP request"},
+    {"from": "api",         "to": "agent",       "label": "query"},
+    {"from": "vectorstore", "to": "agent",       "label": "retrieve top-k"},
+    {"from": "agent",       "to": "llm",         "label": "context + question"},
+    {"from": "llm",         "to": "agent",       "label": "factual answer"},
+    {"from": "agent",       "to": "widget",      "label": "answer"},
+
+    {"from": "kb",          "to": "monitor",     "label": "poll for changes"},
+    {"from": "monitor",     "to": "summarizer",  "label": "new/changed entries"},
+    {"from": "summarizer",  "to": "notifier",    "label": "digest text"},
+    {"from": "notifier",    "to": "stakeholders","label": "email / Slack alert"}
+  ]
+}
